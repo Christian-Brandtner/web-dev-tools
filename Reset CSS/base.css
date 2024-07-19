@@ -1,0 +1,15 @@
+nav {
+    background: #678678;
+}
+main {
+    background: #345345;
+}
+footer {
+    background: #123123;
+}
+article {
+    font-size: larger;
+}
+li:hover {
+    background: #789789;
+}

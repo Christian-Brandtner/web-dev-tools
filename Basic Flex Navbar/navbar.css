@@ -1,0 +1,27 @@
+.nav-list {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    background-color: #eeeeee;
+    box-shadow: 0 0 10px #bbbbbb;
+    border-radius: 0.2rem;
+
+    margin: 0%;
+    padding:1rem 0;
+}
+
+.nav-item {
+    list-style: none;
+    margin-right: 2rem;
+}
+.nav-item a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-item:first-child {
+    margin-right: auto;
+    margin-left: 2rem;
+}
+

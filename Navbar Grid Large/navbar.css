@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none 0px;
+}
+
+:root {
+    --text-main: #e8e8e8;
+    --text-secondary: #909090;
+    --background-main: #050505;
+    --background-secondary: #080808;
+    --navbar-main: linear-gradient(var(--background-main), #101010aa, var(--background-main));
+    --accent-one: #ffa500;
+    --accent-two: #ff8a00;
+}
+
+html {
+    overflow-y: overlay;
+    width: 100vw;
+}
+
+a:link {
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+a:visited {
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+a:active {
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+@media screen and (max-width: 1023.9px) {
+    .hamburger-svg {
+        width: 2.5em;
+        align-self: center;
+        place-self: center;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .hamburger-menu {
+        margin: 0.5em 0.5em 0.5em 0.5em;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    nav {
+        max-height: fit-content;
+    }
+
+    .hamburger-menu {
+        display: none;
+    }
+
+    .nav-item {
+        display: inline-block;
+        grid-area: item;
+
+        margin: 0;
+        height: 100%;
+
+        
+
+        list-style-type: none;
+        color: var(--text-main);
+        text-align: center;
+        text-transform: uppercase;
+        font-size: 12pt;
+        font-family: "Lato-bold", Sans-serif;
+    }
+}
+
+header {
+    width: 100vw;
+
+    background-image: var(--navbar-main);
+}
+
+nav {
+    display: grid;
+    grid-area: navbar;
+    grid-template-areas: "logo blank item";
+    grid-template-columns: 1fr auto auto;
+
+    max-width: 2560px;
+    min-height: 4rem;
+
+    margin: 0 auto;
+}
+
+.logo {
+    grid-area: logo;
+
+    margin: 0.2em 0.2em 0.2em 0.4em;
+    align-self: center;
+}
+
+
+
+.nav-menu {
+    margin-right: 1em;
+    place-self: center;
+}
+
+.nav-item a {
+    padding: 1em;
+}
+
+.logo-svg {
+    margin: 0.5em 0.5em;
+    width: 12rem;
+}
+
+.logo {
+    max-height: fit-content;
+}
+
+.nav-item a {
+    display: inline-block;
+
+    position: relative;
+    z-index: 100;
+
+    background-image: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.nav-item a:before {
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    width: 100%;
+    z-index: -100;
+
+    border-radius: 5px;
+    content: '';
+    background-image: linear-gradient(130deg, var(--accent-one), var(--accent-two));
+    transition: opacity 0.45s;
+}
+
+.nav-item a:hover:before {
+    opacity: 1;
+}
